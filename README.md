@@ -38,23 +38,8 @@
 *   **Education:** B.E. in Electronics & Communication Engineering, *Sri Shakthi Institute of Engineering & Technology* (2025–2029).
 *   **Current Focus:** Mastering advanced microcontroller programming, PCB layout fundamentals, and core semiconductor physics.
 *   **Career Objective:** Actively building a portfolio of practical, hardware-focused projects to land a specialized role in the core electronics and semiconductor industry.
-*   **Beyond the Screen:** When I'm not debugging circuits, I'm exploring high-fidelity audio hardware, researching automotive models, or playing immersive open-world games. 
-
----
-
-### 📊 GitHub Metrics
-
----
-
-### 📊 GitHub Metrics
-
-<div align="left">
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=sivaselvan2008&show_icons=true&bg_color=00000000&hide_border=true&title_color=70a5fd&text_color=8b949e&icon_color=70a5fd" />
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sivaselvan2008&layout=compact&bg_color=00000000&hide_border=true&title_color=70a5fd&text_color=8b949e" />
-</div>
-
----
-
+*   **Beyond the Screen:** When I'm not debugging circuits, I'm exploring high-fidelity audio hardware, researching automotive models, or playing immersive open-world games.
+   
 ---
 
 ### 📬 Connect
